@@ -8,7 +8,7 @@ Gig To Do was created by CapsisMedia (https://capsismedia.com). Company details 
 
 ## Requirements
 
-- Node.js 22 or newer (with npm)
+- Node.js 22 or newer and npm 11 or newer
 - PostgreSQL 16 or newer
 - A domain name with HTTPS in front of the app (nginx, Caddy, or Cloudflare). Sign-in cookies only stick on HTTPS.
 - Optional: a Stripe account with Connect enabled, for card payments and payouts to freelancers
@@ -38,7 +38,7 @@ cd gig-to-do
 npm ci
 ```
 
-`npm ci` needs `package-lock.json`. Do not delete it.
+`npm ci` needs `package-lock.json`. Do not delete it. This lockfile needs npm 11 or newer; npm 10 fails.
 
 ## 2. Database
 
