@@ -5,6 +5,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ## [Unreleased]
 
+### Added
+
+- The project is licensed under the GNU Affero General Public License v3.0 (AGPL-3.0). See `LICENSE`.
+
 ### Changed
 
 - Install requires npm 11 or newer. `npm ci` on this lockfile fails on npm 10.
