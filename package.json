@@ -97,6 +97,7 @@
   "description": "Gig To Do — a self-hosted freelance marketplace (Node.js + PostgreSQL) with optional Stripe card payments.",
   "license": "UNLICENSED",
   "engines": {
-    "node": ">=22"
+    "node": ">=22",
+    "npm": ">=11"
   }
 }

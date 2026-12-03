@@ -3,6 +3,12 @@
 All notable changes to Gig To Do are listed here, newest first.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Changed
+
+- Install requires npm 11 or newer. `npm ci` on this lockfile fails on npm 10.
+
 ## [1.1.0] - 2026-12-03
 
 Marketplace release: listings and orders are shared between accounts, card payments are held until the buyer approves the delivery, and freelancers are paid out through Stripe.
@@ -59,5 +65,6 @@ First release packaged for installing on your own server.
 
 Unversioned source package (date taken from its `package-lock.json`). Freelance marketplace with gigs and packages, job briefs and proposals, contests, custom requests, orders with files, an inbox, disputes, reviews, notifications and an admin desk. Marketplace activity was stored per account.
 
+[Unreleased]: #unreleased
 [1.1.0]: #110---2026-12-03
 [1.0.0]: #100---2026-12-03
