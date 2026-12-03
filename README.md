@@ -1,1 +1,7 @@
-# gigto2027
+# Gig To Do
+
+Gig To Do is a freelance marketplace you install on your own host (Node.js 22+, PostgreSQL 16+, HTTPS).
+
+Full install steps are in [INSTALL.md](INSTALL.md). Changes are in [CHANGELOG.md](CHANGELOG.md).
+
+Created by [CapsisMedia](https://capsismedia.com). Company details are in [COMPANY.txt](COMPANY.txt).
